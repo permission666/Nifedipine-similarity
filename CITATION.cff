@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or workflow, please cite it as below."
+title: "DisGPT: Pixel- and AI-assisted similarity assessment of nifedipine controlled-release tablet release behavior"
+type: software
+authors:
+  - family-names: Yang
+    given-names: YX
+year: 2026
+license: MIT
+keywords:
+  - nifedipine
+  - controlled release
+  - time-lapse imaging
+  - computer vision
+  - multimodal AI
+  - Dify
+abstract: "Public release materials for DisGPT, including a pixel-color Python workflow, a Dify DIS Chatflow export, and a Custom GPT link for release-phenotype similarity assessment of nifedipine controlled-release tablets."

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="330" viewBox="0 0 420 330" role="img" aria-labelledby="title desc">
+  <title id="title">Integrated groups</title>
+  <desc id="desc">Integrated similarity groups for products 02 through 16, using blue for similar groups and red for different groups.</desc>
+  <defs>
+    <style>
+      text {
+        font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif;
+        letter-spacing: 0;
+      }
+      .panel-letter {
+        fill: #111827;
+        font-size: 28px;
+        font-weight: 800;
+      }
+      .title {
+        fill: #111827;
+        font-size: 21px;
+        font-weight: 800;
+      }
+      .group-title {
+        font-size: 17px;
+        font-weight: 800;
+      }
+      .ids {
+        font-size: 16px;
+        font-weight: 700;
+      }
+      .box {
+        rx: 9;
+        stroke-width: 1.6;
+      }
+      .blue-strong {
+        fill: #EFF6FF;
+        stroke: #3B82F6;
+      }
+      .blue-soft {
+        fill: #F5F9FF;
+        stroke: #7AA7F8;
+      }
+      .red-soft {
+        fill: #FFF4F2;
+        stroke: #FB8A80;
+      }
+      .red-strong {
+        fill: #FFF1F1;
+        stroke: #EF4444;
+      }
+      .text-blue-strong {
+        fill: #1D64D8;
+      }
+      .text-blue-soft {
+        fill: #3F7FE8;
+      }
+      .text-red-soft {
+        fill: #F05D4F;
+      }
+      .text-red-strong {
+        fill: #DC2626;
+      }
+      .id-text {
+        fill: #2B3548;
+      }
+    </style>
+  </defs>
+
+  <rect width="420" height="330" fill="#FFFFFF"/>
+
+  <text class="panel-letter" x="18" y="38">B</text>
+  <text class="title" x="108" y="37">Integrated groups</text>
+
+  <g transform="translate(44 58)">
+    <rect class="box blue-strong" x="0" y="0" width="332" height="56"/>
+    <text class="group-title text-blue-strong" x="18" y="24">All methods similar (n = 8):</text>
+    <text class="ids id-text" x="18" y="45">02, 03, 04, 10, 12, 13, 15, 16</text>
+
+    <rect class="box blue-soft" x="0" y="70" width="332" height="56"/>
+    <text class="group-title text-blue-soft" x="18" y="94">2 methods similar (n = 4):</text>
+    <text class="ids id-text" x="18" y="115">05, 09, 11, 14</text>
+
+    <rect class="box red-soft" x="0" y="140" width="332" height="56"/>
+    <text class="group-title text-red-soft" x="18" y="164">1 method similar (n = 2):</text>
+    <text class="ids id-text" x="18" y="185">06, 07</text>
+
+    <rect class="box red-strong" x="0" y="210" width="332" height="56"/>
+    <text class="group-title text-red-strong" x="18" y="234">0 methods similar (n = 1):</text>
+    <text class="ids id-text" x="18" y="255">08</text>
+  </g>
+</svg>
