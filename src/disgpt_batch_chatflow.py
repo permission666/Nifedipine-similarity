@@ -7,7 +7,7 @@ Dependency:
 
 Usage:
     1. Edit APP_CONFIG only.
-    2. Run: python chatflow_api_nifedipine_refactor.py
+    2. Run: python src/disgpt_batch_chatflow.py
     3. Optional: --dry-run / --only-folder NAME / --max-workers N
 """
 
@@ -33,30 +33,30 @@ IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".gif", ".webp"}
 TRANSIENT_STATUS = {429, 500, 502, 503, 504}
 
 BACKGROUND_PROMPT = (
-    "We are analyzing static disintegration images of two Nifedipine "
-    "Controlled-Release Tablets. All images were captured under the same "
-    "experimental conditions. The dissolution medium is phosphate buffer "
-    "at pH 6.8, the temperature was controlled at 38 C, and the total "
-    "observation period was 36 hours. Each message may contain multiple "
+    "We are analyzing time-lapse release images of two nifedipine "
+    "controlled-release tablets. All images were captured under the same "
+    "flow-through imaging conditions. The tablets were exposed to pH 1.0 "
+    "medium for 2 h and then to pH 6.8 medium for the remaining observation "
+    "period. The temperature was maintained at 37 ± 0.5 °C, and the "
+    "total observation period was 36 h. Each message may contain multiple "
     "images representing a time window rather than a single exact time point. "
     "Please use this background consistently when describing the eight "
-    "dimensions of disintegration."
+    "dimensions of release behavior."
 )
 
 MECHANISM_PROMPT = (
-    "Provide a mechanistic interpretation of the observed disintegration behavior.\n"
-    "1) Extract key observable phenomena as evidence statements.\n"
-    "2) Propose 2-3 mechanistic hypotheses and tie each to the evidence.\n"
-    "3) State which formulation or condition factors could drive the differences, "
-    "only if supported by the session data.\n"
-    "4) List alternative explanations and a minimal set of follow-up tests.\n"
-    "Use only information from this session."
+    "Provide a mechanistic interpretation of the observed release behavior. "
+    "Extract key observable phenomena as evidence statements. Propose 2–3 "
+    "mechanistic hypotheses and tie each to the evidence. State which formulation "
+    "or condition factors could drive the differences, only if supported by the "
+    "session data. List alternative explanations and a minimal set of follow-up "
+    "tests. Use only information from this session."
 )
 
 COMPARE_PROMPT = (
-    "Please compare Groups A and B based on their disintegration characteristics "
-    "across the eight dimensions. Decide whether they are likely from the same "
-    "drug, and explain the reasoning."
+    "Please compare Groups A and B based on their release characteristics across "
+    "the eight dimensions. Decide whether the release behavior of Group B is "
+    "visually similar to that of Group A, and explain the reasoning."
 )
 
 
